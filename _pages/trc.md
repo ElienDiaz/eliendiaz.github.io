@@ -1,8 +1,8 @@
 ---
 layout: page
-title: <a href="https://diaz-elie.com/assets/img/Reminiscent.png> Reminiscent </a>
+title:  Reminiscent 
 permalink: /trc
-
+description: <a href="https://diaz-elie.com/assets/img/Reminiscent.png> Click here </a> to full screen the image.
 nav: false
 nav_order: 4
 display_categories:
