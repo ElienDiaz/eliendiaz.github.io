@@ -1,0 +1,41 @@
+# Teaching, newest first. Dates: see education.yaml.
+
+- organization: utah
+  title: Head Teaching Assistant
+  course: Interactive Computer Graphics (CS 6610)
+  period: { start: 2026-01, end: 2026-05, text: Spring 2026 }
+  highlights: [With Professors Cem Yuksel and Jenny Lin]
+
+- organization: utah
+  title: Co-Instructor
+  course: Computer Graphics (CS 4600)
+  period: { start: 2024-08, end: 2024-12, text: Fall 2024 }
+  highlights: [With Professor Cem Yuksel; organized TA instruction and grading]
+
+- organization: utah
+  title: Co-Instructor
+  course: Interactive Computer Graphics (CS 6610)
+  period: { start: 2023-01, end: 2023-05, text: Spring 2023 }
+  highlights: [With Professor Cem Yuksel]
+
+- organization: utah
+  title: Teaching Mentorship
+  course: Computer Graphics (CS 4600)
+  period: { start: 2022-08, end: 2022-12, text: Fall 2022 }
+
+- organization: gatech
+  title: Student Director and Coach
+  course: Georgia Tech Chamber Choir
+  period: { start: 2017-08, end: 2021-05 }
+  highlights: [Directed and Coached the Chamber Choir in Vocal Technique and Music Theory]
+
+- organization: gatech
+  title: Graduate Teaching Assistant
+  course: Computer Graphics (CS 3451)
+  period: { start: 2019-08, end: 2021-05 }
+  highlights: [Course materials for 600+ students; lectured classes of up to 150]
+
+- organization: gatech
+  title: Undergraduate Teaching Assistant
+  course: Computer Graphics (CS 3451)
+  period: { start: 2018-01, end: 2019-05 }

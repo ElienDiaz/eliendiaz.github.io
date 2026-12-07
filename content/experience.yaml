@@ -1,0 +1,29 @@
+# Research and industry positions, newest first, then service. Dates: see education.yaml.
+# Jobs can carry highlight: true or "A sentence": a card in the About section (see publications.yaml).
+
+jobs:
+  - organization: utah-graphics
+    title: Graduate Research Assistant
+    detail: "Advisor: Dr. Cem Yuksel"
+    period: { start: 2021-08, end: present }
+    highlights:
+      - Author on SIGGRAPH, SIGGRAPH Asia and ACM Transactions on Graphics publications
+      - Simulation frameworks (VBD, AVBD, XPBD), collision handling, and rendering
+
+  - organization: roblox
+    title: Research Intern
+    detail: Supervised by Cem Yuksel, Victor Zordan and Morgan McGuire
+    period: { start: 2023-06, end: 2023-08, text: Summer 2023 }
+    highlights:
+      - Built prototypes for rendering problems in Roblox
+
+  - organization: workiva
+    title: Software Engineering Intern
+    period: { start: 2018-06, end: 2018-08, text: Summer 2018 }
+    highlights:
+      - Maintained a collaborative online workspace for accountants in an Agile team
+
+service:
+  - title: Reviewer
+    detail: "SIGGRAPH and IEEE Transactions on Visualization and Computer Graphics: technical paper submissions"
+    period: { start: 2025-01, end: present, text: 2025 - present }

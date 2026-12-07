@@ -1,0 +1,96 @@
+# Site-wide settings: address, section order, navigation, hero cards and printable CV.
+# Every section id must be one of: about, publications, projects, music,
+# experience, teaching, education, awards, skills, languages.
+
+url: https://diaz-elie.com/
+
+# hero:
+  # The banner images are listed in banner.yaml.
+  # The four cards under the name. "{publications}" is replaced by the number of papers.
+  # highlights:
+  #   - value: "{publications}"
+  #     label: SIGGRAPH, SIGGRAPH Asia and TOG publications
+  #   - value: Audience Choice
+  #     label: Real-Time Live!, SIGGRAPH 2025
+  #   - value: Silver
+  #     label: International Chorus Contest 2025
+  #   - value: PhD
+  #     label: University of Utah, expected 2026
+
+# Social preview (Open Graph) image, 1200x630.
+ogImage:
+  source: PitchPipe.png
+  focus: [0.5, 0.3]
+  alt: A pitch pipe rendered among rows of teapots
+
+# The home page, top to bottom. `nav` is the label in the top bar; leave it out to
+# keep a section off the bar. A `row` puts sections side by side on wide screens.
+sections:
+  - { id: about, title: About me, nav: About }
+  - { id: publications, title: Publications, nav: Publications }
+  - { id: projects, title: Projects, nav: Projects }
+  - { id: music, title: Music, nav: Music }
+  - { id: experience, title: Experience, nav: Experience }
+  - { id: teaching, title: Teaching, nav: Teaching }
+  - { id: education, title: Education, nav: Education }
+  - { id: awards, title: Honors and awards, nav: Awards }
+  - row:
+      - { id: skills, title: Skills, span: 2 }
+      - { id: languages, title: Languages }
+
+# The printable CV: three versions, each a page (/print/combined/, /print/academic/,
+# /print/music/) and a PDF (cv-combined.pdf, ...). /print/ lets the visitor choose.
+#
+#   label        in menus and in the PDF's file name
+#   description  under the label on /print/
+#   summary      the paragraph under the header: profile (profile.yaml) or music (music.yaml)
+#   sections     top to bottom. Ids: education, publications, experience, teaching,
+#                service, awards, skills, languages, and from music.yaml:
+#                  ensembles         one bullet per ensemble (cvEnsembles), with positions and contributions
+#                  ensemble-summary  the same ensembles condensed to one line per category
+#                `first: [Instruments]` on the skills section lists those groups (skills.yaml
+#                `area`) first on that version, then the rest in file order.
+#
+# Entries in the content files can carry `cv: [academic]`, `cv: [music]` or both.
+# An untagged entry is on every version that has its section; a tagged one only on
+# the versions it lists. `tagged: true` on a section keeps only the entries tagged
+# for that version. The combined CV shows every entry.
+print:
+  combined:
+    label: Full CV
+    description: Research, teaching and music together.
+    sections:
+      - { id: education, title: Education }
+      - { id: publications, title: Publications }
+      - { id: experience, title: Research and industry experience }
+      - { id: teaching, title: Teaching }
+      - { id: service, title: Service }
+      - { id: awards, title: Honors and awards }
+      - { id: ensembles, title: Ensembles }
+      - { id: skills, title: Skills }
+      - { id: languages, title: Languages }
+
+  academic:
+    label: Academic CV
+    description: Research, publications, teaching and service, with a summary of ensembles.
+    sections:
+      - { id: education, title: Education }
+      - { id: publications, title: Publications }
+      - { id: experience, title: Research and industry experience }
+      - { id: teaching, title: Teaching }
+      - { id: service, title: Service }
+      - { id: awards, title: Honors and awards }
+      - { id: ensemble-summary, title: Ensembles }
+      - { id: skills, title: Skills }
+      - { id: languages, title: Languages }
+
+  music:
+    label: Music CV
+    description: Ensembles with positions and contributions, contest results and skills.
+    summary: music
+    sections:
+      - { id: ensembles, title: Ensembles }
+      - { id: awards, title: Honors and awards }
+      - { id: education, title: Education }
+      - { id: skills, title: Skills, first: [Instruments] }
+      - { id: languages, title: Languages }

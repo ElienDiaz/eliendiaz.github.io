@@ -1,0 +1,23 @@
+# Degrees, newest first.
+#
+# Dates, here and in every file:
+#   end: 2021-05                      a single date ("May 2021")
+#   start: 2019-08, end: 2021-05      a range ("Aug 2019 - May 2021")
+#   end: present                      still ongoing
+#   expected: true                    "Est. Dec 2026"
+#   text: Summer 2023                 shown as written (start/end are still required for order)
+
+- organization: utah
+  degree: PhD in Computing
+  detail: Graphics and Visualization Track
+  period: { end: 2026-12, expected: true }
+
+- organization: gatech
+  degree: Master of Science in Computer Science
+  detail: Focus on Computer Graphics
+  period: { end: 2021-05 }
+
+- organization: gatech
+  degree: Bachelor of Science in Computer Science
+  detail: Highest Honors
+  period: { end: 2019-05 }

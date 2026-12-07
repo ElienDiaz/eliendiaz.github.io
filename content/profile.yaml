@@ -1,0 +1,38 @@
+# Who the site is about. The longer About text is in about.md.
+
+name: Elie R. Diaz
+# The name as it appears on publications (shown in bold in author lists).
+publishedName: Elie Diaz
+# Used in the page title, the printable CV and search results.
+title: PhD Candidate, University of Utah Graphics Lab
+# Under the name in the hero: "<role> · <affiliation>".
+role: PhD Candidate
+affiliation:
+  name: University of Utah Graphics Lab
+  url: https://graphics.cs.utah.edu/
+email: eliericardo@hotmail.com
+# A square-ish photo in assets/source/.
+portrait: prof_pic.jpg
+
+# One line under the name.
+tagline: >-
+  Graphics researcher working on physics-based simulation and an
+  active musician specializing in vocal performances.
+
+# 2–3 sentences at the top of the page and the printable CV.
+summary: >-
+  I am a Computing PhD Candidate at the University of Utah, researching physics-based
+  simulation in Dr. Cem Yuksel's graphics lab. My work includes research into local position-based
+  methods (AVBD, VBD, XPBD) applied to a variety of materials and scenes, with advancements in using
+  Smoothed Particle Hydrodynamics (SPH) for simulating incompressible fluids. Outside of the lab,
+  I am an active musician in several ensembles and am an active competitor in the Barbershop Harmony 
+  Society's Contests held around the world.
+
+# Buttons in the hero and icons in the footer; QR codes on the printable CV unless
+# `print: false`. icon: github, linkedin, soundcloud, instagram, youtube, orcid,
+# googlescholar, x, bluesky, email or website (the default).
+links:
+  - { label: GitHub, url: "https://github.com/ElienDiaz", icon: github }
+  - { label: LinkedIn, url: "https://www.linkedin.com/in/eliediaz", icon: linkedin }
+  - { label: SoundCloud, url: "https://soundcloud.com/elie-diaz-965006234", icon: soundcloud, print: false }
+  - { label: Instagram, url: "https://instagram.com/charliethebuzz", icon: instagram, print: false }

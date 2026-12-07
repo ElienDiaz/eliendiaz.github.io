@@ -1,0 +1,253 @@
+# The Music section. Images: see projects.yaml.
+#
+# Carousels (website only), items newest first; add new ones at the top. Fields:
+#   title, ensemble        required
+#   context, year, description, image   optional (no image: a titled panel)
+#   url                    the recording
+#   kind                   youtube | soundcloud | playlist
+#   highlight              true or "A sentence": a card in the About section (see publications.yaml)
+
+# Markdown allowed (links, emphasis).
+intro: >-
+  I have experience with vocal music, piano and some arranging. These days I
+  mostly perform with local choruses and quartets and make multitracks for part
+  learning both for my own ensembles and for other ensembles around the country. 
+  More on [SoundCloud](https://soundcloud.com/elie-diaz-965006234).
+
+# Plain text: the summary at the top of the printable music CV.
+summary: >-
+  Barbershop singer with experience in vocal music, piano and arranging. I compete
+  with choruses and quartets, including the 2025 and 2026 International Silver Medalist
+  "Music City Chorus" and the 2022 Rocky Mountain District Champion quartet "Mischief",
+  and make multitrack learning tracks for a variety of ensembles of all voices.
+
+carousels:
+  - title: Performances
+    items:
+      - title: I Believe (parody)
+        ensemble: Music City Chorus
+        context: BHS International Chorus Contest 2026
+        year: 2026
+        description: International Silver Medalist performance.
+        image: MCC_26.jpg
+        url: https://www.youtube.com/watch?v=3LLXPwFUbxw
+        kind: youtube
+        highlight: true
+
+      - title: My Way
+        ensemble: Music City Chorus
+        context: BHS International Chorus Contest 2025
+        year: 2025
+        description: International Silver Medalist performance.
+        image: MCC.jpg
+        url: https://youtu.be/EtA_CBqVSNY
+        kind: youtube
+
+      - title: On the Street Where You Live
+        ensemble: Mischief
+        context: International Quartet Contest 2025 · Denver, CO
+        year: 2025
+        description: International Quartet Quarterfinals.
+        image: { source: Int2025_Mischief.jpg, focus: [0.5, 0.4] }
+        url: https://youtu.be/A42NgJoSzT4
+        kind: youtube
+
+      - title: Walkin' On Sunshine
+        ensemble: Saltaires
+        context: International Chorus Contest 2025
+        year: 2025
+        image: { source: SaltairesLogo.png, fit: contain }
+        url: https://youtu.be/utODJDkL-T4
+        kind: youtube
+
+      - title: Best Day Ever
+        ensemble: Prism Barbershop Chorus
+        context: International Chorus Contest 2024
+        year: 2024
+        image: { source: PrismLogo.png, fit: contain }
+        url: https://youtu.be/SBkAgC6QFs8
+        kind: youtube
+
+      - title: Someday · Devil May Care
+        ensemble: Mischief
+        context: International Quartet Qualifiers · Ogden, UT
+        year: 2023
+        image: { source: RMD_Prelims_Mischief.jpg, focus: [0.5, 0.4] }
+        url: https://youtu.be/dTYV-K-6rbo
+        kind: youtube
+
+      - title: International Varsity Quartet Contest
+        ensemble: Scatterbrained
+        year: 2022
+        description: Singing with my collegiate quartet.
+        image: { source: Scatterbrained.jpg, focus: [0.5, 0.4] }
+        url: https://youtu.be/gPJEgoDofS8
+        kind: youtube
+
+  - title: Multitracks
+    items:
+      - title: Golden Groove Tags
+        ensemble: Grant Goulding
+        context: Ongoing project
+        description: Learning tracks for 100 tags by Grant Goulding.
+        image: { source: GoldenGroove.jpg, fit: contain }
+        url: https://youtube.com/playlist?list=PLNmbFZ3nUmKkH8PzJ8XIV5Ls5852zMZxc
+        kind: playlist
+
+      - title: Walkin' On Sunshine
+        ensemble: The Saltaires Barbershop Chorus
+        context: Arranged by Grant Goulding
+        image: { source: SaltairesLogo.png, fit: contain }
+        url: https://soundcloud.com/elie-diaz-965006234/walkin-on-sunshine
+        kind: soundcloud
+
+      - title: Someday
+        ensemble: Mischief Quartet
+        context: From The Hunchback of Notre Dame · Arranged by Grant Goulding
+        image: { source: RMD_Prelims_Mischief.jpg, focus: [0.5, 0.4] }
+        url: https://soundcloud.com/elie-diaz-965006234/someday
+        kind: soundcloud
+
+# Ensemble roles, grouped, shown under the carousels on the website. (The printable
+# CVs use cvEnsembles below.) Dates: see education.yaml.
+# Each group can name what you sing or play: voicePart: [Baritone] and/or
+# instrument: [Piano] (lists), shown after its name.
+ensembles:
+  - title: Barbershop chorus competitor
+    groups:
+      - { name: Music City Chorus, url: "https://www.musiccitychorus.org/", note: 2025 International Silver Medalist, voicePart: [Tenor] }
+      - { name: Saltaires, url: "https://saltaires.org/", voicePart: [Tenor] }
+      - { name: Mosaic, url: "https://mosaic.wasatchfront.org/", voicePart: [Tenor, Lead, Baritone] }
+      - { name: Prism, url: "https://www.facebook.com/theprismchorus/", voicePart: [Lead] }
+      - { name: Atlanta Vocal Project, url: "https://atlantavocalproject.com/", voicePart: [Tenor] }
+      - { name: THX, url: "https://www.facebook.com/thxchorus/", voicePart: [Baritone] }
+    period: { start: 2012-01, end: present }
+    highlights: [Music team member and section leader; learning tracks]
+
+  - title: Barbershop quartet competitor
+    groups:
+      - { name: Mischief, url: "https://www.facebook.com/Q.Mischief/", note: "2022 RMD Quartet Champion, International Quartet Quarterfinalist", voicePart: [Tenor] }
+      - { name: Character Limit, note: District Finalist, voicePart: [Tenor] }
+      - { name: Gridlock, note: District Semifinalist, voicePart: [Lead, Tenor] }
+      - { name: Scatterbrained, note: International Varsity Quartet Finalist, voicePart: [Lead, Tenor] }
+    period: { start: 2012-01, end: present }
+
+  - title: Student director, Georgia Tech Chamber Choir
+    groups:
+      - { name: Georgia Tech Chamber Choir, note: under Dr. Jerry Ulrich, voicePart: [Tenor], instrument: [Piano] }
+    period: { start: 2015-08, end: 2021-05 }
+    highlights: [Directed groups from octets to the full choir; Internal Vice President and accompanist]
+
+# Each ensemble on the printable CVs, in the order listed here. The music and full
+# CVs show one bullet per ensemble; the academic CV shows one line per category
+# (names only, plus the years they span). Fields:
+#   name, category        required; category groups the academic CV's lines
+#   url                   the ensemble's site
+#   note                  a result after the name, e.g. 2025 International Silver Medalist
+#   period                years, e.g. { start: 2019-08, end: present } (see education.yaml)
+#   voicePart, instrument what you sing or play: one or both, each a list, e.g. voicePart: [Baritone];
+#                         every ensemble should have one (the build warns about any without)
+#   positions             your roles, e.g. [Section leader, Music team]
+#   contributions         bullets under the ensemble, e.g. [Produced learning tracks for the 2025 contest set]
+# Empty fields are left off the CV.
+cvEnsembles:
+  - name: THX
+    url: "https://www.facebook.com/thxchorus/"
+    category: Barbershop choruses
+    note: 2014 International Chorus Competitor
+    period: { start: 2013-08, end: 2015-05 }
+    voicePart: [Baritone]
+    positions: []
+    contributions: []
+
+  - name: Atlanta Vocal Project
+    url: "https://atlantavocalproject.com/"
+    category: Barbershop choruses
+    # note:
+    period: { start: 2018-07, end: 2021-07 }
+    voicePart: [Tenor]
+    positions: [Music Team Member]
+    contributions: []
+
+  - name: Saltaires
+    url: "https://saltaires.org/"
+    category: Barbershop choruses
+    # note:
+    period: { start: 2021-08, end: present }
+    voicePart: [Tenor]
+    positions: [Vice President of Music and Performance, Music Team Leader, Performance Coach, Learning Track Producer]
+    contributions: []
+
+  - name: Mosaic
+    url: "https://mosaic.wasatchfront.org/"
+    category: Barbershop choruses
+    # note:
+    period: { start: 2026-04, end: present }
+    voicePart: [Tenor]
+    positions: [Vice President of Music and Performance, Music Team Leader, Performance Coach, Learning Track Producer]
+    contributions: []
+
+  - name: Prism
+    url: "https://www.facebook.com/theprismchorus/"
+    category: Barbershop choruses
+    # note:
+    period: { start: 2024-01, end: 2025-01 }
+    voicePart: [Lead]
+    positions: [Lead Section Leader, Learning Track Producer]
+    contributions: [Continue to produce learning tracks past my tenure as an active singer]
+
+  - name: Music City Chorus
+    url: "https://www.musiccitychorus.org/"
+    category: Barbershop choruses
+    note: 2025 and 2026 Silver Medalist Chorus
+    period: { start: 2025-06, end: present }
+    voicePart: [Tenor]
+    positions: [Remote Member]
+    contributions: []
+
+  - name: Character Limit
+    category: Barbershop quartets
+    note: Rocky Mountain District Quartet Finalist
+    period: { start: 2026-08, end: present }
+    voicePart: [Tenor]
+    positions: []
+    contributions: []
+
+  - name: Gridlock
+    category: Barbershop quartets
+    note: Rocky Mountain District Quartet Semifinalist
+    period: { start: 2024-08, end: present }
+    voicePart: [Lead, Tenor]
+    positions: []
+    contributions: [Learning Track Production]
+
+  - name: Mischief
+    url: "https://www.facebook.com/Q.Mischief/"
+    category: Barbershop quartets
+    note: 2022 Rocky Mountain District Quartet Champion
+    period: { start: 2022-08, end: 2025-07 }
+    voicePart: [Tenor]
+    positions: []
+    contributions: [Learning Track Production]
+
+  - name: Scatterbrained
+    category: Barbershop quartets
+    note: International Varsity Quartet Finalist
+    period: { start: 2019-07, end: 2022-07 }
+    voicePart: [Lead, Tenor]
+    positions: []
+    contributions: [Learning Track Production]
+
+  - name: Georgia Tech Chamber Choir
+    category: Classical ensembles
+    period: { start: 2015-08, end: 2021-05 }
+    voicePart: [Tenor]
+    instrument: [Piano]
+    positions: [Student Director, Rehearsal Accompanist, Student Arranger, Vice President of Internal Logistics, Chorus Manager]
+    contributions: [Planned and rehearsed the "Pops Songs" repertoire for the 2018 tour in Cyprus]
+
+  - name: Florida All-State Choirs
+    category: Classical ensembles
+    period: { start: 2012-01, end: 2015-01 }
+    voicePart: [Tenor]
+    positions: [2012-2014 Concert Choir, 2015 Reading Choir]

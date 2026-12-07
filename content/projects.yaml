@@ -1,0 +1,57 @@
+# Project cards, in display order.
+# highlight: true or "A sentence": a card in the About section (see publications.yaml).
+#
+# Images, here and in every file: a file in assets/source/, then `npm run images`.
+#   image: TeapotRenderingCompetition.png                     cropped to 16:9 around the center
+#   image: { source: MCC.jpg, focus: [0.5, 0.4] }             crop around a point (x, y from 0 to 1)
+#   image: { source: SaltairesLogo.png, fit: contain }        letterboxed on white, for logos
+
+- name: Reminiscent
+  description: >-
+    My entry to the 2026–2027 Teapot Rendering Competition, rendered with the path
+    tracer I built in the Rendering with Ray Tracing Course (CS 6620).
+  tags: [Path tracing, Rendering]
+  image: Reminiscent.png
+  url: https://graphics.cs.utah.edu/trc/
+  urlLabel: Teapot Rendering Competition
+
+- name: The Teapot Senate
+  description: >-
+    My entry to the 2025–2026 Teapot Rendering Competition, rendered with the path
+    tracer I built in the Rendering with Ray Tracing Course (CS 6620).
+  tags: [Path tracing, Rendering]
+  image: TeapotRenderingCompetition.png
+  url: https://graphics.cs.utah.edu/trc/
+  urlLabel: Teapot Rendering Competition
+
+- name: Implicit Position-Based Fluids
+  description: An SPH scheme that uses a second-order implicit descent optimization. SIGGRAPH Asia 2025.
+  tags: [Fluids, SPH, Simulation]
+  image: ipbf.gif
+  url: https://graphics.cs.utah.edu/research/projects/ipbf/
+  urlLabel: Project page
+
+- name: Augmented Vertex Block Descent
+  description: >-
+    Presented at SIGGRAPH 2025 as a paper and as a Real-Time Live! demo, where it
+    won the Audience Choice award.
+  tags: [VBD, Rigid bodies, Simulation]
+  image: colosseum-teaser1.jpg
+  url: https://graphics.cs.utah.edu/research/projects/avbd/
+  urlLabel: Project page
+
+- name: Strand-Based Hair Rendering
+  description: >-
+    Designed and maintained the PBD and VBD simulation of hair meshes behind the
+    real-time hair rendering pipeline.
+  tags: [Hair, PBD, VBD]
+  image: RTHairRenderingPublication.jpg
+  url: https://cemyuksel.com/research/hairmesh_rendering/
+  urlLabel: Project page
+
+- name: Shortest Path to Boundary
+  description: Built the PBD simulator used to test the paper's collision detection for self-intersecting meshes.
+  tags: [Collisions, PBD]
+  image: sig23_shortest_path.jpg
+  url: https://graphics.cs.utah.edu/research/projects/shortest-path-to-boundary/
+  urlLabel: Project page

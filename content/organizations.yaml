@@ -1,0 +1,23 @@
+# Organizations, referenced by key from the other files (e.g. `organization: utah`).
+# logo: an image under static/ (shown on a white tile). Without one, the initials are shown.
+
+utah:
+  name: University of Utah
+  logo: /media/uofu.svg
+  url: https://graphics.cs.utah.edu/
+utah-graphics:
+  name: University of Utah Graphics Lab
+  logo: /media/uofu.svg
+  url: https://graphics.cs.utah.edu/
+gatech:
+  name: Georgia Institute of Technology
+  logo: /media/gatech.svg
+  url: https://www.gatech.edu/
+roblox:
+  name: Roblox
+  logo: /media/roblox.svg
+  url: https://research.roblox.com/
+workiva:
+  name: Workiva
+  logo: /media/workiva.webp
+  url: https://www.workiva.com/

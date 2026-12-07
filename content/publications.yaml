@@ -1,0 +1,75 @@
+# What publications.bib doesn't say: preview image, links and an optional note
+# (e.g. an award). Keys match the citation keys in publications.bib; the build
+# fails if a paper is in one file and not the other. Images: see projects.yaml.
+#
+# Link kinds (they pick the icon): paper, publisher, video, demo, code, other.
+#
+# highlight: true shows the paper as a card in the About section (with its venue);
+# highlight: "A sentence" shows that sentence instead. The same field works in
+# projects.yaml, music.yaml (carousel items), awards.yaml and experience.yaml (jobs).
+
+# Co-author homepages. Authors not listed are shown without a link.
+authorHomepages:
+  Gaurav Bhokare: https://www.gauravbhokare.com/
+  Eisen Montalvo-Ruiz: https://eisen.montalvo.cv/
+  Jerry Hsu: https://jerryhsu.io/
+  Chris Giles: https://www.linkedin.com/in/chris-giles-1b3683111/
+  He Chen: https://ankachan.github.io/
+  Cem Yuksel: http://www.cemyuksel.com/
+
+papers:
+  Diaz2025:
+    preview: ipbf.gif
+    highlight: true
+    links:
+      - { kind: paper, label: Paper, url: "https://graphics.cs.utah.edu/research/projects/ipbf/ipbf.pdf", size: 14.3MB }
+      - { kind: publisher, label: Publisher's Page, url: "https://doi.org/10.1145/3757377.3764005" }
+      - { kind: video, label: YouTube Video, url: "https://www.youtube.com/watch?v=I3ri18uJ7XU" }
+      - { kind: other, label: Project Page, url: "https://graphics.cs.utah.edu/research/projects/ipbf/" }
+
+  Giles2025:
+    preview: colosseum-teaser1.jpg
+    highlight: true
+    links:
+      - { kind: paper, label: Paper, url: "https://graphics.cs.utah.edu/research/projects/avbd/Augmented_VBD-SIGGRAPH25.pdf" }
+      - { kind: publisher, label: Publisher's Page, url: "https://doi.org/10.1145/3731195" }
+      - { kind: video, label: YouTube Video, url: "https://www.youtube.com/watch?v=bwJgifqvd5M" }
+      - { kind: video, label: Two-Minute Papers, url: "https://www.youtube.com/watch?v=TzIKbjuSy2A" }
+      - { kind: demo, label: 2D Demo, url: "https://graphics.cs.utah.edu/research/projects/avbd/avbd_demo2d.html" }
+      - { kind: demo, label: 3D Demo, url: "https://graphics.cs.utah.edu/research/projects/avbd/avbd_demo3d.html" }
+      - { kind: code, label: 2D Source Code, url: "https://github.com/savant117/avbd-demo2d" }
+      - { kind: code, label: 3D Source Code, url: "https://github.com/savant117/avbd-demo3d" }
+      - { kind: other, label: Project Page, url: "https://graphics.cs.utah.edu/research/projects/avbd/" }
+
+  Giles2025RTL:
+    preview: colosseum-teaser2.jpg
+    note: Audience Choice Award
+    links:
+      - { kind: paper, label: Extended Abstract, url: "https://graphics.cs.utah.edu/research/projects/avbd/Augmented_VBD-SIGGRAPH25_RTL.pdf" }
+      - { kind: publisher, label: Publisher's Page, url: "https://doi.org/10.1145/3721243.3735982" }
+
+  Bhokare2024:
+    preview: RTHairRenderingPublication.jpg
+    links:
+      - { kind: paper, label: Paper, url: "https://cemyuksel.com/research/hairmesh_rendering/Real-Time_Hair_Rendering_with_Hair_Meshes-SIGGRAPH24.pdf", size: 9.4MB }
+      - { kind: paper, label: Supplemental Document, url: "https://cemyuksel.com/research/hairmesh_rendering/Real-Time_Hair_Rendering_with_Hair_Meshes-Supplemental.pdf", size: 0.5MB }
+      - { kind: publisher, label: Publisher's Page, url: "https://doi.org/10.1145/3641519.3657521" }
+      - { kind: video, label: YouTube Video, url: "https://www.youtube.com/watch?v=rv6e518-VjY" }
+      - { kind: demo, label: WebGL Demo, url: "https://cemyuksel.com/research/hairmesh_rendering/demo/" }
+      - { kind: video, label: Two-Minute Papers, url: "https://www.youtube.com/watch?v=WYTOxOhKl3Y" }
+
+  Chen2023:
+    preview: sig23_shortest_path.jpg
+    links:
+      - { kind: paper, label: Paper (Preprint), url: "https://graphics.cs.utah.edu/research/projects/shortest-path-to-boundary/sig23_shortest_path.pdf" }
+      - { kind: paper, label: Supplemental Document, url: "https://graphics.cs.utah.edu/research/projects/shortest-path-to-boundary/sig23_shortest_path-supplemental.pdf" }
+      - { kind: publisher, label: Publisher's Page, url: "https://doi.org/10.1145/3592136" }
+      - { kind: video, label: YouTube Video, url: "https://www.youtube.com/watch?v=qRBHY9ntwbU" }
+      - { kind: code, label: Source Code, url: "https://github.com/AnkaChan/Shortest-Path-to-Boundary-for-Self-Intersecting-Meshes" }
+
+  Bhokare2023:
+    preview: RTHairRendering.jpg
+    links:
+      - { kind: paper, label: Extended Abstract, url: "https://cemyuksel.com/research/papers/hairmesh_rendering_siggraph_2023_rtl.pdf" }
+      - { kind: publisher, label: Publisher's Page, url: "https://doi.org/10.1145/3588430.3597247" }
+      - { kind: video, label: YouTube Video, url: "https://www.youtube.com/watch?v=LwgOfPbDYRU" }

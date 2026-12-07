@@ -1,0 +1,21 @@
+# The hero banner. Each time the page loads, up to 5 of these images (3 on phones)
+# are picked at random and shown side by side in slanted strips. Without
+# JavaScript, the first 5 are shown.
+#
+# Each image: a file in assets/source/, then `npm run images`.
+#   - source: PitchPipe.png                          cropped around the center
+#   - source: MCC.jpg
+#     focus: [0.5, 0.3]                              what stays in view (x, y from 0 to 1)
+#     alt: Music City Chorus on the contest stage    optional; without one the image is decorative
+#
+# Each strip shows a roughly 5:4 piece of its image, so wide images lose their sides.
+
+images:
+  - source: PitchPipe.png
+  - source: Reminiscent.png
+  - source: colosseum-teaser2.jpg
+  - source: IPBFTeaser.jpg
+  - source: MCC.jpg
+  - source: MCC_26.jpg
+  - source: RTHairRenderingPublication.jpg
+  - source: Scatterbrained.jpg

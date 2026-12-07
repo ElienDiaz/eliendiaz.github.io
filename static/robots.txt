@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Crawl-delay: 10
+# Paths that don't exist here; kept from the previous robots.txt so scanners get no hints.
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /config/
+Disallow: /logs/
+Disallow: /backup/
+Disallow: /.env
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+
+Sitemap: https://diaz-elie.com/sitemap.xml

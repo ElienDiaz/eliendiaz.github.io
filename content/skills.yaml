@@ -1,0 +1,12 @@
+# Skill groups, shown as tags. The printable CV lists them as "Area: a, b, c".
+
+- area: Research
+  items: [Physics-based simulation, Collision handling, Ray tracing, Real-time rendering, Computer animation]
+- area: Simulation methods
+  items: [VBD / AVBD, XPBD, SPH, MPM]
+- area: Languages
+  items: [C++, Python, C, Java, TypeScript, GLSL]
+- area: Libraries and tools
+  items: [OpenGL, WebGL, TBB, Eigen, Blender]
+- area: Instruments
+  items: [Piano, Concert percussion, Voice]

@@ -1,0 +1,38 @@
+# Honors and awards, newest first. Dates: see education.yaml (only years are shown).
+# cv: which printable CVs list the award (see site.yaml `print`); untagged: all of them.
+# highlight: true or "A sentence": a card in the About section (see publications.yaml).
+
+- title: SIGGRAPH Real-Time Live! Audience Choice Award
+  detail: "“Crazy Fast Physics! Augmented Vertex Block Descent in Action!”, SIGGRAPH 2025"
+  period: { end: 2025-08 }
+  cv: [academic]
+
+- title: International Silver Medalist Chorus
+  detail: Music City Chorus, Barbershop Harmony Society International Chorus Contest
+  period: { end: 2025-07 }
+  cv: [music]
+
+- title: International Silver Medalist Chorus
+  detail: Music City Chorus, Barbershop Harmony Society International Chorus Contest
+  period: { end: 2026-07 }
+  cv: [music]
+
+- title: Rocky Mountain District Quartet Champion
+  detail: Mischief Quartet
+  period: { end: 2022-09 }
+  cv: [music]
+
+- title: Shane & Robin Robison Fellowship
+  detail: University of Utah, for outstanding students beginning a PhD in computer science
+  period: { end: 2021-08, text: Fall 2021 }
+  cv: [academic]
+
+- title: Outstanding Undergraduate Teaching Assistant
+  detail: Georgia Tech College of Computing, for Computer Graphics (CS 3451)
+  period: { end: 2020-04, text: Spring 2020 }
+  cv: [academic]
+
+- title: Gates Millennium Scholar
+  detail: Bill & Melinda Gates Foundation, funding undergraduate and graduate degrees
+  period: { start: 2015-01, end: 2025-12 }
+  cv: [academic]

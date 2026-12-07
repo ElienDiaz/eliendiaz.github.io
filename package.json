@@ -1,0 +1,44 @@
+{
+  "name": "diaz-elie.com",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "svelte-kit sync && vite dev --host",
+    "build": "vite build",
+    "preview": "node scripts/preview.mjs",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "verify": "npm run check && npm run build && npm run pdf",
+    "images": "node scripts/image-manifest.ts && python scripts/images.py",
+    "pdf": "node scripts/pdf.mjs",
+    "prepare": "node scripts/prepare.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs"
+  },
+  "devDependencies": {
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.4.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.0",
+    "@tailwindcss/vite": "^4.3.0",
+    "@types/node": "^22.20.7",
+    "lighthouse": "^13.6.0",
+    "marked": "^18.4.0",
+    "playwright-core": "^1.65.1",
+    "qrcode-generator": "^1.4.4",
+    "svelte": "^5.59.0",
+    "svelte-check": "^4.7.0",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

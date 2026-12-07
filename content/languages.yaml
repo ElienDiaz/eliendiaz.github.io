@@ -1,0 +1,4 @@
+# Spoken languages. level: 1–5, drawn as a bar; label is the text shown.
+
+- { name: Spanish, label: Native, level: 5 }
+- { name: English, label: Native, level: 5 }

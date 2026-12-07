@@ -1,0 +1,8 @@
+#!/bin/sh
+# Runs the full check (types, build, PDF) before every push.
+# Skip once with: git push --no-verify
+echo "pre-push: npm run verify"
+if ! npm run verify --silent; then
+  echo "pre-push: verify failed; push cancelled." >&2
+  exit 1
+fi
