@@ -275,10 +275,10 @@ export interface Section {
 
 export interface Site {
   url: string
-  hero: {
-    /** "{publications}" already replaced. */
-    // highlights: { value: string; label: string }[]
-  }
+  // hero: {
+  //   /** "{publications}" already replaced. */
+  //   // highlights: { value: string; label: string }[]
+  // }
   ogImageAlt: string
   /** The home page, top to bottom; each row is one section or several side by side. */
   rows: Section[][]
