@@ -133,7 +133,7 @@ export type MusicLinkKind = "youtube" | "soundcloud" | "playlist"
 
 export interface MusicItem extends Tagged {
   title: string
-  ensemble: string
+  ensemble?: string
   context?: string
   year?: number
   description?: string

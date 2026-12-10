@@ -24,7 +24,7 @@ summary: >-
 carousels:
   - title: Performances
     items:
-      - title: I Believe (parody)
+      - title: I Believe (Parody)
         ensemble: Music City Chorus
         context: BHS International Chorus Contest 2026
         year: 2026
@@ -87,24 +87,21 @@ carousels:
   - title: Multitracks
     items:
       - title: Golden Groove Tags
-        ensemble: Grant Goulding
-        context: Ongoing project
+        context: Arranged by Grant Goulding
         description: Learning tracks for 100 tags by Grant Goulding.
         image: { source: GoldenGroove.jpg, fit: contain }
         url: https://youtube.com/playlist?list=PLNmbFZ3nUmKkH8PzJ8XIV5Ls5852zMZxc
         kind: playlist
 
       - title: Walkin' On Sunshine
-        ensemble: The Saltaires Barbershop Chorus
         context: Arranged by Grant Goulding
         image: { source: SaltairesLogo.png, fit: contain }
         url: https://soundcloud.com/elie-diaz-965006234/walkin-on-sunshine
         kind: soundcloud
 
       - title: Someday
-        ensemble: Mischief Quartet
         context: From The Hunchback of Notre Dame · Arranged by Grant Goulding
-        image: { source: RMD_Prelims_Mischief.jpg, focus: [0.5, 0.4] }
+        image: { source: Charlie.jpg, focus: [0.5, 0.5] }
         url: https://soundcloud.com/elie-diaz-965006234/someday
         kind: soundcloud
 
@@ -113,18 +110,18 @@ carousels:
 # Each group can name what you sing or play: voicePart: [Baritone] and/or
 # instrument: [Piano] (lists), shown after its name.
 ensembles:
-  - title: Barbershop chorus competitor
+  - title: Barbershop Chorus Singer
     groups:
-      - { name: Music City Chorus, url: "https://www.musiccitychorus.org/", note: 2025 International Silver Medalist, voicePart: [Tenor] }
-      - { name: Saltaires, url: "https://saltaires.org/", voicePart: [Tenor] }
+      - { name: Music City Chorus, url: "https://www.musiccitychorus.org/", note: 2025 & 2026 International Silver Medalist Chorus, voicePart: [Tenor] }
+      - { name: Saltaires, url: "https://saltaires.org/", note: International Chorus Competitor, voicePart: [Tenor] }
+      - { name: Prism, url: "https://www.facebook.com/theprismchorus/", note: International Chorus Competitor, voicePart: [Lead] }
       - { name: Mosaic, url: "https://mosaic.wasatchfront.org/", voicePart: [Tenor, Lead, Baritone] }
-      - { name: Prism, url: "https://www.facebook.com/theprismchorus/", voicePart: [Lead] }
       - { name: Atlanta Vocal Project, url: "https://atlantavocalproject.com/", voicePart: [Tenor] }
-      - { name: THX, url: "https://www.facebook.com/thxchorus/", voicePart: [Baritone] }
+      - { name: THX, url: "https://www.facebook.com/thxchorus/", note: International Chorus Competitor, voicePart: [Baritone] }
     period: { start: 2012-01, end: present }
     highlights: [Music team member and section leader; learning tracks]
 
-  - title: Barbershop quartet competitor
+  - title: Barbershop Quartet Singer
     groups:
       - { name: Mischief, url: "https://www.facebook.com/Q.Mischief/", note: "2022 RMD Quartet Champion, International Quartet Quarterfinalist", voicePart: [Tenor] }
       - { name: Character Limit, note: District Finalist, voicePart: [Tenor] }
@@ -132,7 +129,7 @@ ensembles:
       - { name: Scatterbrained, note: International Varsity Quartet Finalist, voicePart: [Lead, Tenor] }
     period: { start: 2012-01, end: present }
 
-  - title: Student director, Georgia Tech Chamber Choir
+  - title: Student Director, Georgia Tech Chamber Choir
     groups:
       - { name: Georgia Tech Chamber Choir, note: under Dr. Jerry Ulrich, voicePart: [Tenor], instrument: [Piano] }
     period: { start: 2015-08, end: 2021-05 }

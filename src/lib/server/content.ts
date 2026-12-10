@@ -194,7 +194,7 @@ const schemas = {
         items: z.array(
           z.strictObject({
             title: text,
-            ensemble: text,
+            ensemble: text.optional(),
             context: text.optional(),
             year: z.number().int().min(1900).max(2100).optional(),
             description: text.optional(),
@@ -587,7 +587,7 @@ function collectHighlights(
         {
           kind: "music",
           title: m.title,
-          detail: [m.ensemble, m.context].filter(Boolean).join(" · "),
+          detail: m.ensemble ? [m.ensemble, m.context].filter(Boolean).join(" · ") : String(m.context),
           image: m.image,
           url: m.url,
           when: m.year ? String(m.year) : undefined,
