@@ -180,7 +180,7 @@ cvEnsembles:
     category: Barbershop choruses
     # note:
     period: { start: 2026-04, end: present }
-    voicePart: [Tenor]
+    voicePart: [Baritone, Lead, Tenor]
     positions: [Vice President of Music and Performance, Music Team Leader, Performance Coach, Learning Track Producer]
     contributions: []
 
