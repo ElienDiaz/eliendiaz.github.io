@@ -151,7 +151,7 @@ cvEnsembles:
   - name: Saltaires
     url: "https://saltaires.org/"
     category: Barbershop choruses
-    # note:
+    note: TTBB International Chorus Competitor
     period: { start: 2021-08, end: present }
     voicePart: [Tenor]
     positions: [Vice President of Music and Performance, Music Team Leader, Performance Coach, Learning Track Producer]
@@ -160,7 +160,7 @@ cvEnsembles:
   - name: Mosaic
     url: "https://mosaic.wasatchfront.org/"
     category: Barbershop choruses
-    # note:
+    note: All Voices Barbershop Chorus
     period: { start: 2026-04, end: present }
     voicePart: [Baritone, Lead, Tenor]
     positions: [Vice President of Music and Performance, Music Team Leader, Performance Coach, Learning Track Producer]
@@ -187,7 +187,7 @@ cvEnsembles:
   - name: Prism
     url: "https://www.facebook.com/theprismchorus/"
     category: Barbershop choruses
-    # note:
+    note: All Voices International Chorus Competitor
     period: { start: 2024-01, end: 2025-01 }
     voicePart: [Lead]
     positions: [Lead Section Leader, Learning Track Producer]
@@ -220,7 +220,7 @@ cvEnsembles:
   - name: Atlanta Vocal Project
     url: "https://atlantavocalproject.com/"
     category: Barbershop choruses
-    # note:
+    note: TTBB International Chorus Competitor
     period: { start: 2018-07, end: 2021-07 }
     voicePart: [Tenor]
     positions: [Music Team Member]
@@ -237,7 +237,7 @@ cvEnsembles:
   - name: THX
     url: "https://www.facebook.com/thxchorus/"
     category: Barbershop choruses
-    note: 2014 International Chorus Competitor
+    note: TTBB International Chorus Competitor
     period: { start: 2013-08, end: 2015-05 }
     voicePart: [Baritone]
     positions: []
