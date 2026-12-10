@@ -148,24 +148,6 @@ ensembles:
 #   contributions         bullets under the ensemble, e.g. [Produced learning tracks for the 2025 contest set]
 # Empty fields are left off the CV.
 cvEnsembles:
-  - name: THX
-    url: "https://www.facebook.com/thxchorus/"
-    category: Barbershop choruses
-    note: 2014 International Chorus Competitor
-    period: { start: 2013-08, end: 2015-05 }
-    voicePart: [Baritone]
-    positions: []
-    contributions: []
-
-  - name: Atlanta Vocal Project
-    url: "https://atlantavocalproject.com/"
-    category: Barbershop choruses
-    # note:
-    period: { start: 2018-07, end: 2021-07 }
-    voicePart: [Tenor]
-    positions: [Music Team Member]
-    contributions: []
-
   - name: Saltaires
     url: "https://saltaires.org/"
     category: Barbershop choruses
@@ -184,15 +166,6 @@ cvEnsembles:
     positions: [Vice President of Music and Performance, Music Team Leader, Performance Coach, Learning Track Producer]
     contributions: []
 
-  - name: Prism
-    url: "https://www.facebook.com/theprismchorus/"
-    category: Barbershop choruses
-    # note:
-    period: { start: 2024-01, end: 2025-01 }
-    voicePart: [Lead]
-    positions: [Lead Section Leader, Learning Track Producer]
-    contributions: [Continue to produce learning tracks past my tenure as an active singer]
-
   - name: Music City Chorus
     url: "https://www.musiccitychorus.org/"
     category: Barbershop choruses
@@ -201,6 +174,24 @@ cvEnsembles:
     voicePart: [Tenor]
     positions: [Remote Member]
     contributions: []
+
+  - name: Mischief
+    url: "https://www.facebook.com/Q.Mischief/"
+    category: Barbershop quartets
+    note: 2022 Rocky Mountain District Quartet Champion
+    period: { start: 2022-08, end: 2025-07 }
+    voicePart: [Tenor]
+    positions: []
+    contributions: [Learning Track Production]
+
+  - name: Prism
+    url: "https://www.facebook.com/theprismchorus/"
+    category: Barbershop choruses
+    # note:
+    period: { start: 2024-01, end: 2025-01 }
+    voicePart: [Lead]
+    positions: [Lead Section Leader, Learning Track Producer]
+    contributions: [Continue to produce learning tracks past my tenure as an active singer]
 
   - name: Character Limit
     category: Barbershop quartets
@@ -218,15 +209,6 @@ cvEnsembles:
     positions: []
     contributions: [Learning Track Production]
 
-  - name: Mischief
-    url: "https://www.facebook.com/Q.Mischief/"
-    category: Barbershop quartets
-    note: 2022 Rocky Mountain District Quartet Champion
-    period: { start: 2022-08, end: 2025-07 }
-    voicePart: [Tenor]
-    positions: []
-    contributions: [Learning Track Production]
-
   - name: Scatterbrained
     category: Barbershop quartets
     note: International Varsity Quartet Finalist
@@ -235,6 +217,15 @@ cvEnsembles:
     positions: []
     contributions: [Learning Track Production]
 
+  - name: Atlanta Vocal Project
+    url: "https://atlantavocalproject.com/"
+    category: Barbershop choruses
+    # note:
+    period: { start: 2018-07, end: 2021-07 }
+    voicePart: [Tenor]
+    positions: [Music Team Member]
+    contributions: []
+
   - name: Georgia Tech Chamber Choir
     category: Classical ensembles
     period: { start: 2015-08, end: 2021-05 }
@@ -242,6 +233,15 @@ cvEnsembles:
     instrument: [Piano]
     positions: [Student Director, Rehearsal Accompanist, Student Arranger, Vice President of Internal Logistics, Chorus Manager]
     contributions: [Planned and rehearsed the "Pops Songs" repertoire for the 2018 tour in Cyprus]
+
+  - name: THX
+    url: "https://www.facebook.com/thxchorus/"
+    category: Barbershop choruses
+    note: 2014 International Chorus Competitor
+    period: { start: 2013-08, end: 2015-05 }
+    voicePart: [Baritone]
+    positions: []
+    contributions: []
 
   - name: Florida All-State Choirs
     category: Classical ensembles
