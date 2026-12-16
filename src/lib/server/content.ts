@@ -55,6 +55,8 @@ const image = z.union([
 ])
 type ImageInput = z.infer<typeof image>
 
+/** The favicon source: just the file name, or with a crop focus. */
+const faviconImage = z.union([text, z.strictObject({ source: text, focus: focus.default([0.5, 0.5]) })])
 const orgKey = text
 
 /**
@@ -125,6 +127,7 @@ const schemas = {
     affiliation: z.strictObject({ name: text, url: url.optional() }),
     email: z.email(),
     portrait: text,
+    favicon: faviconImage.optional(),
     tagline: text,
     summary: text,
     links: z.array(
@@ -339,6 +342,7 @@ export interface Loaded {
     banner: BannerSpec[]
     og: { source: string; focus: [number, number] }
     portrait: string
+    favicon?: { source: string; focus: [number, number] }
     cards: CardSpec[]
   }
 }
@@ -402,6 +406,12 @@ export function loadContent({ checkBuiltImages = true }: LoadOptions = {}): Load
   }
   sourceExists("site.yaml", site.ogImage.source)
   sourceExists("profile.yaml", profile.portrait)
+
+  const favicon =
+    typeof profile.favicon === "string"
+      ? { source: profile.favicon, focus: [0.5, 0.5] as [number, number] }
+      : profile.favicon
+  if (favicon) sourceExists("profile.yaml", favicon.source)
 
   const publications = mergePublications(pubMeta, profile, (input) => card("publications.yaml", input))
 
@@ -514,7 +524,7 @@ export function loadContent({ checkBuiltImages = true }: LoadOptions = {}): Load
     images: {
       banner,
       og: { source: site.ogImage.source, focus: site.ogImage.focus },
-      portrait: profile.portrait,
+      portrait: profile.portrait, favicon,
       cards: [...cards.values()],
     },
   }

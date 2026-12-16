@@ -14,6 +14,11 @@ email: contact@diaz-elie.com
 # A square-ish photo in assets/source/.
 portrait: prof_pic.jpg
 
+# Optional: the favicon and app icons. A file name in assets/source/, or
+# { source: file.png, focus: [0.5, 0.5] } to choose the crop. Without it, they come
+# from the portrait.
+favicon: elien.png
+
 # One line under the name.
 tagline: >-
   Graphics researcher working on physics-based simulation and an

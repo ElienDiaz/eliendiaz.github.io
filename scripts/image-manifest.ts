@@ -15,4 +15,7 @@ try {
 }
 mkdirSync(".svelte-kit", { recursive: true })
 writeFileSync(".svelte-kit/images.json", JSON.stringify(images, null, 2))
-console.log(`image-manifest: ${images.banner.length} banner images, ${images.cards.length} card images, plus social image and portrait`)
+const faviconNote = images.favicon ? `favicon from ${images.favicon.source}` : "favicon from the portrait"
+console.log(
+  `image-manifest: ${images.banner.length} banner images, ${images.cards.length} card images, plus social image, portrait and ${faviconNote}`,
+)

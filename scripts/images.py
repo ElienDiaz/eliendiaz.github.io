@@ -12,9 +12,11 @@ Outputs to static/media/:
   - banner/<name>-480|960.avif/webp   hero banner slices (content/banner.yaml), 5:4 crops
                                       around each image's focus; the folder is rebuilt each run
   - og-image.jpg                      1200x630 social preview (site.yaml ogImage)
-  - profile-256.avif/webp             portrait in the hero (profile.yaml portrait), and
-                                      static/favicon.png, apple-touch-icon.png, icon-192/512.png
+  - profile-256.avif/webp             portrait in the hero (profile.yaml portrait)
   - cards/<name>.webp                 640x360 card images; the folder is rebuilt each run
+
+And to the static root (profile.yaml favicon, falling back to the portrait):
+  - favicon.png, apple-touch-icon.png, icon-192.png, icon-512.png
 """
 
 import json
@@ -30,6 +32,7 @@ CARDS = OUT / "cards"
 BANNER = OUT / "banner"
 MANIFEST = ROOT / ".svelte-kit" / "images.json"
 CARD_SIZE = (640, 360)
+CENTER = (0.5, 0.5)
 
 
 def flatten(im: Image.Image) -> Image.Image:
@@ -85,12 +88,17 @@ def og(spec) -> None:
 def portrait(source: str) -> None:
     im = flatten(Image.open(SRC / source))
     side = min(im.size)
-    im = cover(im, side, side, (0.5, 0.5)).resize((256, 256), Image.LANCZOS)
+    im = cover(im, side, side, CENTER).resize((256, 256), Image.LANCZOS)
     save(im, "profile-256")
-    # Favicon and app icons: the portrait, at the static root where app.html and
-    # manifest.webmanifest point. Home screens crop icons to their own shapes, so
-    # these are full squares.
-    big = cover(flatten(Image.open(SRC / source)), side, side, (0.5, 0.5))
+
+
+def favicon(spec) -> None:
+    """Favicon and app icons, at the static root where app.html and
+    manifest.webmanifest point. Home screens crop icons to their own shapes, so
+    these are full squares. spec is {"source": filename, "focus": [x, y]}."""
+    im = flatten(Image.open(SRC / spec["source"]))
+    side = min(im.size)
+    big = cover(im, side, side, spec.get("focus", CENTER))
     for size, name in [(64, "favicon.png"), (180, "apple-touch-icon.png"), (192, "icon-192.png"), (512, "icon-512.png")]:
         big.resize((size, size), Image.LANCZOS).save(ROOT / "static" / name, optimize=True)
 
@@ -129,6 +137,8 @@ def main() -> None:
         banner(spec)
     og(manifest["og"])
     portrait(manifest["portrait"])
+    # Optional: without a favicon entry, the icons come from the portrait, centered.
+    favicon(manifest.get("favicon") or {"source": manifest["portrait"], "focus": list(CENTER)})
     for spec in manifest["cards"]:
         card(spec)
 
