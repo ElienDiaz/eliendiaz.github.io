@@ -15,6 +15,7 @@ images:
   - source: Reminiscent.png
   - source: colosseum-teaser2.jpg
   - source: IPBFTeaser.jpg
+    focus: [0.75, 0.50]
   - source: MCC.jpg
   - source: MCC_26.jpg
   - source: RTHairRenderingPublication.jpg
