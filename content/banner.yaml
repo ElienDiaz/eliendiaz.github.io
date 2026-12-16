@@ -17,6 +17,8 @@ images:
   - source: IPBFTeaser.jpg
     focus: [0.75, 0.50]
   - source: MCC.jpg
+    focus: [1.00, 0.50]
   - source: MCC_26.jpg
   - source: RTHairRenderingPublication.jpg
+    focus: [0.00, 0.50]
   - source: Scatterbrained.jpg
